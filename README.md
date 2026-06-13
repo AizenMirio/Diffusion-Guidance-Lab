@@ -1,11 +1,12 @@
 # Diffusion Guidance Lab
 
-This repository contains earlier coursework on denoising diffusion
-probabilistic models and classifier-free guidance from IIT Bombay `CS726`.
+DDPM and classifier-free guidance experiments on toy 2D datasets, with
+reproducible evaluation and visualizations.
 
 It includes compact implementations and experiments for unconditional diffusion
 sampling, class-conditional generation, and lightweight evaluation on toy 2D
-datasets.
+datasets. Originally developed as IIT Bombay coursework and later cleaned for
+reproducibility.
 
 ## What This Project Demonstrates
 
