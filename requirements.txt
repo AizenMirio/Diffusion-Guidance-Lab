@@ -1,0 +1,13 @@
+--index-url https://download.pytorch.org/whl/cu126
+--extra-index-url https://pypi.org/simple
+
+torch==2.11.0
+
+numpy
+scipy
+scikit-learn
+matplotlib
+tqdm
+pyemd
+notebook
+ipykernel

@@ -1,0 +1,254 @@
+[
+  {
+    "dataset": "moons",
+    "model": "DDPM",
+    "target": "full",
+    "guidance": "N/A",
+    "final_loss": 0.49414066039025784,
+    "nll": 0.9295174479484558,
+    "emd": 38.31364518081614
+  },
+  {
+    "dataset": "moons",
+    "model": "CFG",
+    "target": "class 0",
+    "guidance": 0,
+    "final_loss": 0.37320878356695175,
+    "nll": 1.0380479097366333,
+    "emd": 163.70872730790956
+  },
+  {
+    "dataset": "moons",
+    "model": "CFG",
+    "target": "class 0",
+    "guidance": 0.5,
+    "final_loss": 0.37320878356695175,
+    "nll": 0.6476606130599976,
+    "emd": 61.34409415774108
+  },
+  {
+    "dataset": "moons",
+    "model": "CFG",
+    "target": "class 0",
+    "guidance": 1,
+    "final_loss": 0.37320878356695175,
+    "nll": 0.50434410572052,
+    "emd": 17.85066571820381
+  },
+  {
+    "dataset": "moons",
+    "model": "CFG",
+    "target": "class 0",
+    "guidance": 2,
+    "final_loss": 0.37320878356695175,
+    "nll": 0.4162769317626953,
+    "emd": 40.60280072379329
+  },
+  {
+    "dataset": "moons",
+    "model": "CFG",
+    "target": "class 0",
+    "guidance": 5,
+    "final_loss": 0.37320878356695175,
+    "nll": 0.40908411145210266,
+    "emd": 52.3745402191383
+  },
+  {
+    "dataset": "moons",
+    "model": "CFG",
+    "target": "class 1",
+    "guidance": 1,
+    "final_loss": 0.37320878356695175,
+    "nll": 0.4880048632621765,
+    "emd": 19.288197414129847
+  },
+  {
+    "dataset": "circles",
+    "model": "DDPM",
+    "target": "full",
+    "guidance": "N/A",
+    "final_loss": 0.49580700509250164,
+    "nll": 0.9876561760902405,
+    "emd": 35.373891295301526
+  },
+  {
+    "dataset": "circles",
+    "model": "CFG",
+    "target": "class 0",
+    "guidance": 0,
+    "final_loss": 0.4411681070923805,
+    "nll": 1.100064992904663,
+    "emd": 38.87952359400535
+  },
+  {
+    "dataset": "circles",
+    "model": "CFG",
+    "target": "class 0",
+    "guidance": 0.5,
+    "final_loss": 0.4411681070923805,
+    "nll": 1.104377031326294,
+    "emd": 28.181561346326564
+  },
+  {
+    "dataset": "circles",
+    "model": "CFG",
+    "target": "class 0",
+    "guidance": 1,
+    "final_loss": 0.4411681070923805,
+    "nll": 1.1176081895828247,
+    "emd": 26.100339201187516
+  },
+  {
+    "dataset": "circles",
+    "model": "CFG",
+    "target": "class 0",
+    "guidance": 2,
+    "final_loss": 0.4411681070923805,
+    "nll": 1.1385977268218994,
+    "emd": 28.65728268413541
+  },
+  {
+    "dataset": "circles",
+    "model": "CFG",
+    "target": "class 0",
+    "guidance": 5,
+    "final_loss": 0.4411681070923805,
+    "nll": 1.1606541872024536,
+    "emd": 47.07866285856052
+  },
+  {
+    "dataset": "circles",
+    "model": "CFG",
+    "target": "class 1",
+    "guidance": 1,
+    "final_loss": 0.4411681070923805,
+    "nll": 0.7105754017829895,
+    "emd": 29.121097644618327
+  },
+  {
+    "dataset": "manycircles",
+    "model": "DDPM",
+    "target": "full",
+    "guidance": "N/A",
+    "final_loss": 0.4294334128499031,
+    "nll": 0.5655120015144348,
+    "emd": 38.148025124395105
+  },
+  {
+    "dataset": "manycircles",
+    "model": "CFG",
+    "target": "class 0",
+    "guidance": 0,
+    "final_loss": 0.22139590047299862,
+    "nll": 0.6101433634757996,
+    "emd": 154.44517284140667
+  },
+  {
+    "dataset": "manycircles",
+    "model": "CFG",
+    "target": "class 0",
+    "guidance": 0.5,
+    "final_loss": 0.22139590047299862,
+    "nll": -0.13509556651115417,
+    "emd": 42.82696222581015
+  },
+  {
+    "dataset": "manycircles",
+    "model": "CFG",
+    "target": "class 0",
+    "guidance": 1,
+    "final_loss": 0.22139590047299862,
+    "nll": -0.29118865728378296,
+    "emd": 9.03254219158415
+  },
+  {
+    "dataset": "manycircles",
+    "model": "CFG",
+    "target": "class 0",
+    "guidance": 2,
+    "final_loss": 0.22139590047299862,
+    "nll": -0.33417701721191406,
+    "emd": 24.580476181798655
+  },
+  {
+    "dataset": "manycircles",
+    "model": "CFG",
+    "target": "class 0",
+    "guidance": 5,
+    "final_loss": 0.22139590047299862,
+    "nll": -0.3595152795314789,
+    "emd": 33.63827174703902
+  },
+  {
+    "dataset": "manycircles",
+    "model": "CFG",
+    "target": "class 4",
+    "guidance": 1,
+    "final_loss": 0.22139590047299862,
+    "nll": -0.2820917069911957,
+    "emd": 14.391233103370755
+  },
+  {
+    "dataset": "blobs",
+    "model": "DDPM",
+    "target": "full",
+    "guidance": "N/A",
+    "final_loss": 0.2711354298517108,
+    "nll": 0.03297039493918419,
+    "emd": 16.99730995584811
+  },
+  {
+    "dataset": "blobs",
+    "model": "CFG",
+    "target": "class 0",
+    "guidance": 0,
+    "final_loss": 0.20921786408871412,
+    "nll": -0.08427523821592331,
+    "emd": 59.623631227827076
+  },
+  {
+    "dataset": "blobs",
+    "model": "CFG",
+    "target": "class 0",
+    "guidance": 0.5,
+    "final_loss": 0.20921786408871412,
+    "nll": -0.265203058719635,
+    "emd": 16.432237123573973
+  },
+  {
+    "dataset": "blobs",
+    "model": "CFG",
+    "target": "class 0",
+    "guidance": 1,
+    "final_loss": 0.20921786408871412,
+    "nll": -0.29386287927627563,
+    "emd": 10.500892893885384
+  },
+  {
+    "dataset": "blobs",
+    "model": "CFG",
+    "target": "class 0",
+    "guidance": 2,
+    "final_loss": 0.20921786408871412,
+    "nll": -0.3044125437736511,
+    "emd": 11.749984031821686
+  },
+  {
+    "dataset": "blobs",
+    "model": "CFG",
+    "target": "class 0",
+    "guidance": 5,
+    "final_loss": 0.20921786408871412,
+    "nll": -0.29360926151275635,
+    "emd": 32.69320706188107
+  },
+  {
+    "dataset": "blobs",
+    "model": "CFG",
+    "target": "class 1",
+    "guidance": 1,
+    "final_loss": 0.20921786408871412,
+    "nll": 0.15022000670433044,
+    "emd": 51.40110009130743
+  }
+]
